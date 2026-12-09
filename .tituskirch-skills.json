@@ -8,5 +8,8 @@
   "docs": {
     "preset": "app",
     "render": "duxt"
+  },
+  "maintainRepo": {
+    "schedule": true
   }
 }
