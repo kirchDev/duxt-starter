@@ -21,8 +21,8 @@
     "check": "pnpm build"
   },
   "dependencies": {
-    "@kirchdev/duxt": "^0.17.0",
-    "nuxt": "^4.6.4"
+    "@kirchdev/duxt": "^0.24.0",
+    "nuxt": "^4.7.1"
   },
   "engines": {
     "node": ">=24.15.0"
